@@ -1,3 +1,6 @@
+# habit-coach
+Open-source Kotlin Multiplatform habit tracker with an AI coach. Weighted habits, streaks and rewards, and it works fully offline.
+
 This is a Kotlin Multiplatform project targeting Android, iOS.
 
 * [/iosApp](./iosApp/iosApp) contains an iOS application. Even if you’re sharing your UI with Compose Multiplatform,
